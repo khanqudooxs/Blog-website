@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+
+body{
+ background-color:rgb(112, 194, 238)
+
+}
+nav {
+  background-color: rgb(40, 239, 29);
+}
+
+ul {
+  list-style-type:none;
+  margin: 0px;
+  padding: 9px;
+  display: flex;                
+  justify-content: center;   
+}
+li{
+margin: 30px;    
+}    
+
+li a {
+display:block ; 
+color: blue;
+text-align: center;
+font-size :30px; 
+text-decoration:none;  
+}
+li a:hover{
+background-color: greenyellow;
+}
+.slider {
+  display: block;
+  margin: 0 auto;
+  width: 600px;
+  height: 400px;
+  object-fit: cover;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<ul><li>
+<li><a href="home.html">Home</a></li>
+<li> <a href="Artical.html">Articles</a></li>
+<li><a href="category.html">Category</a></li>
+<li><a href="about.html">About</a></li>
+
+</ul>
+</nav><br>
+<meta charset="UTF-8">
+  <button onclick="goBack()">Back</button>
+<button onclick="goNext()">Next</button>
+<button onclick="closeWindow()">Close</button>
+
+<script>
+  function goBack() {
+    window.history.back();   
+  }
+
+  function goNext() {
+    window.history.forward(); 
+  }
+
+  function closeWindow() {
+    window.close();   
+  }
+</script>
+<h2 style="text-align:center;">Auto Image Slider</h2>
+<img class="slider" src="https://picsum.photos/400/250?random=1" alt="Slider">
+  <script>
+    let images = [
+      "https://picsum.photos/400/250?random=1",
+      "https://picsum.photos/400/250?random=2",
+      "https://picsum.photos/400/250?random=3",
+      "https://picsum.photos/400/250?random=4"
+    ];
+    let index = 0;
+    function changeImage() {
+      index++;
+      if (index >= images.length) {
+        index = 0;
+      }
+      document.getElementById("slider").src = images[index];
+    }
+    // Change image every 2 seconds
+    setInterval(changeImage, 2000);
+  </script>
+<br>
+<div style="display:flex; justify-content:center; align-items:center; gap:10px;">
+  <img src="a.jpg" style="width: 400px;px; height:250px; object-fit:cover;">
+  <img src="b.jpg" style="width:400px; height:250px; object-fit:cover;">
+  <img src="c.jpg" style="width: 400px;px; height: 250px;px; object-fit:cover;">
+</div>
+
+
+<img src="4.jpg">
+<img src="5.jpg">
+<img src="6.jpg">
+<img src="a.jpg">
+<img src="b.jpg">
+<img src="c.jpg">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog website</title>
+  <!-- yahan apka main content hoga -->
+
+  <!-- Footer -->
+  <footer style="background:#222; color:#fff; text-align:center; padding:20px;">
+
+    <h3>Address</h3>
+  
+    <p>📍 Talka Mirpur Mathelo, District Ghotki, Sindh, Pakistan</p>
+    <p>📞 Phone: 0303-3745982 | WhatsApp: 0303-3745892</p>
+    <p>📧 Email: qudooskhan550@gmail.com</p>
+
+    <p>🌐 Follow us: 
+      <a href="#" style="color:#fff; text-decoration:none;">Facebook</a> | 
+      <a href="#" style="color:#fff; text-decoration:none;">Instagram</a>
+    </p>
+
+    <p style="margin-top:10px; font-size:14px;">© 2025 Abdul Qudoos — All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
